@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Face_Anim
+  serializedVersion: 6
+  m_Legacy: 1
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves: []
+  m_ScaleCurves: []
+  m_FloatCurves: []
+  m_PPtrCurves:
+  - curve:
+    - time: 0
+      value: {fileID: 21300000, guid: fe0abc76cfcbf82498fbd3cec18644b7, type: 3}
+    - time: 0.5
+      value: {fileID: 21300000, guid: 2242ca18afd21f344b3071a6f2c70218, type: 3}
+    - time: 1
+      value: {fileID: 21300000, guid: 5125218a18f5278458a6bc4cded76ae6, type: 3}
+    - time: 1.5
+      value: {fileID: 21300000, guid: be00c345be61ff44aaa2da5e99fae14a, type: 3}
+    - time: 2
+      value: {fileID: 21300000, guid: f5bc341409a87574d82aeb538d009477, type: 3}
+    - time: 2.5
+      value: {fileID: 21300000, guid: 11db094d27a565d46b051a581c5cf97c, type: 3}
+    - time: 3
+      value: {fileID: 21300000, guid: 14c2a1226fd2d774a91d2e125577dba5, type: 3}
+    - time: 3.5
+      value: {fileID: 21300000, guid: 04b1c71f374c2b342bc9dc6e3e1786fb, type: 3}
+    - time: 4
+      value: {fileID: 21300000, guid: 6443fa7d1fc53fb49b86e91bb004c09e, type: 3}
+    - time: 4.5
+      value: {fileID: 21300000, guid: 75358955065e80b48b4cc2c4ecccfa73, type: 3}
+    - time: 5
+      value: {fileID: 21300000, guid: 24c4573fe4779e142a1b9196cf030fcd, type: 3}
+    attribute: m_Sprite
+    path: metarig/spine/spine.001/spine.002/spine.003/spine.004/spine.005/spine.006/face/Face/Image
+    classID: 114
+    script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_SampleRate: 60
+  m_WrapMode: 2
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_ClipBindingConstant:
+    genericBindings: []
+    pptrCurveMapping: []
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 5.016667
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 1
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_Events: []

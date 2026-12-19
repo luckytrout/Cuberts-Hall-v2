@@ -1,0 +1,25 @@
+fileFormatVersion: 2
+guid: f3e8a480426be874c91772307737a23e
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Gluten
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 026a7fb686f8fee4d87e85ea55162038, type: 3}
+  - {fileID: 12800000, guid: b3459e0da56fa8545933871e6ac3cbe7, type: 3}
+  - {fileID: 12800000, guid: 308b2f0fee6beaf4dbaf750995df2ebc, type: 3}
+  - {fileID: 12800000, guid: 10408507fa5e6f840b47228e57798949, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
